@@ -9,7 +9,7 @@
 <link>https://noefontana.github.io/</link>
 <atom:link href="https://noefontana.github.io/index.xml" rel="self" type="application/rss+xml"/>
 <description>Technical notes on Perception, ML, and Engineering Leadership.</description>
-<generator>quarto-1.8.27</generator>
+<generator>quarto-1.11.9</generator>
 <lastBuildDate>Sat, 07 Mar 2026 00:00:00 GMT</lastBuildDate>
 <item>
   <title>Vibe-Coding Perception Pipelines Without Losing Control</title>
@@ -20,6 +20,19 @@
 
 
 
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Note
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Update (Nov 2026 — <code>v0.11.0</code>):</strong> The numbers below are from March 2026. Since then (<a href="https://github.com/NoeFontana/locus-tag">repo</a>, <a href="https://noefontana.github.io/locus-tag/latest/">docs</a>), <code>render-tag</code> corner error dropped to <strong>0.062 px</strong>, validation expanded to real cameras (<code>EuRoC</code>: <strong>92.1% recall</strong>, <strong>0.258 px</strong> median error) and real failure modes were fed back into synthetic tests where clean renders fell short.</p>
+</div>
+</div>
 <p>This post details the evaluation infrastructure and architectural guardrails required to safely vibe-code (ship functional code without reading it) a high-performance classical perception pipeline and how to keep development velocity from stalling under review and regression load. locus-tag and render-tag, personal projects built to explore these ideas, serve as the concrete case study.</p>
 <section id="the-system-under-test-locus-tag" class="level1" data-number="1">
 <h1 data-number="1"><span class="header-section-number">1</span> The System Under Test: locus-tag</h1>
@@ -128,6 +141,7 @@
 <div>
 <p></p><figure class="figure"><p></p>
 <div>
+
 <pre class="mermaid mermaid-js">sequenceDiagram
     participant App as Application
     participant Det as Detector
@@ -191,7 +205,7 @@
 </div>
 
 
-</div></section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@online{fontana2026,
+</div></section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><div class="code-copy-outer-scaffold"><pre class="sourceCode quarto-appendix-bibtex code-with-copy"><code class="sourceCode bibtex">@online{fontana2026,
   author = {Fontana, Noé},
   title = {Vibe-Coding {Perception} {Pipelines} {Without} {Losing}
     {Control}},
@@ -199,9 +213,9 @@
   url = {https://noefontana.github.io/posts/2026-03-07-vibe-coding-pipelines/},
   langid = {en}
 }
-</code></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-fontana2026" class="csl-entry quarto-appendix-citeas">
+</code></pre></div><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-fontana2026" class="csl-entry quarto-appendix-citeas">
 Fontana, Noé. 2026. <span>“Vibe-Coding Perception Pipelines Without
-Losing Control.”</span> March 7, 2026. <a href="https://noefontana.github.io/posts/2026-03-07-vibe-coding-pipelines/">https://noefontana.github.io/posts/2026-03-07-vibe-coding-pipelines/</a>.
+Losing Control.”</span> March 7. <a href="https://noefontana.github.io/posts/2026-03-07-vibe-coding-pipelines/">https://noefontana.github.io/posts/2026-03-07-vibe-coding-pipelines/</a>.
 </div></div></section></div> ]]></description>
   <category>perception</category>
   <category>robotics</category>

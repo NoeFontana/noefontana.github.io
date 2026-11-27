@@ -1,4 +1,140 @@
-/* Global styles */
+/* Global typography & restrained editorial palette */
+:root {
+    --ink: #181a1f;
+    --ink-muted: #5a6270;
+    --border-subtle: #e6e8ec;
+    --surface-subtle: #f8f9fb;
+    --accent: #1d4ed8;
+}
+
 body {
-    font-family: 'Inter', sans-serif;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    color: var(--ink);
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 {
+    letter-spacing: -0.02em;
+    font-weight: 600;
+    color: var(--ink);
+}
+
+a {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+/* Minimal editorial navbar */
+.navbar {
+    background-color: #ffffff !important;
+    border-bottom: 1px solid var(--border-subtle);
+    padding-top: 0.7rem;
+    padding-bottom: 0.7rem;
+}
+
+.navbar-brand {
+    font-weight: 600;
+    font-size: 1rem;
+    letter-spacing: -0.015em;
+    color: var(--ink) !important;
+}
+
+.navbar-nav .nav-link {
+    font-size: 0.92rem;
+    font-weight: 500;
+    color: var(--ink-muted) !important;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    color: var(--ink) !important;
+}
+
+/* Home hero */
+.home-hero {
+    padding: 1.5rem 0 1.75rem;
+    margin-bottom: 1.75rem;
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.home-hero h1.home-name {
+    font-size: 1.9rem;
+    margin-top: 0;
+    margin-bottom: 0.65rem;
+    border-bottom: none;
+}
+
+.home-hero p {
+    font-size: 1.05rem;
+    color: var(--ink-muted);
+    margin-bottom: 0.9rem;
+    max-width: 62ch;
+}
+
+.home-links {
+    font-size: 0.92rem;
+    font-weight: 500;
+    color: var(--ink-muted);
+}
+
+/* Section headings on home */
+section h2.home-section,
+h2.home-section {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--ink-muted);
+    font-weight: 600;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    border-bottom: none;
+}
+
+/* Clean listing rows */
+#writing .quarto-post {
+    border-bottom: 1px solid var(--border-subtle);
+    padding: 0.9rem 0;
+    margin-bottom: 0;
+    gap: 1.25rem;
+}
+
+#writing .quarto-post:last-child {
+    border-bottom: none;
+}
+
+#writing .quarto-post .listing-title {
+    font-size: 1.15rem;
+    font-weight: 600;
+    margin-bottom: 0.3rem;
+}
+
+#writing .quarto-post .listing-description {
+    font-size: 0.95rem;
+    color: var(--ink-muted);
+    line-height: 1.55;
+}
+
+#writing .quarto-post .metadata {
+    font-size: 0.85rem;
+    color: var(--ink-muted);
+    flex-basis: 18%;
+}
+
+/* Projects & general polish */
+hr {
+    border-color: var(--border-subtle);
+    opacity: 1;
+    margin: 2rem 0;
+}
+
+.nav-footer {
+    border-top: 1px solid var(--border-subtle);
+    font-size: 0.85rem;
+    color: var(--ink-muted);
 }
