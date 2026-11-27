@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Projects – Perception &amp; Engineering</title>
+<title>Projects — Noé Fontana – Perception &amp; Engineering</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -81,10 +81,10 @@ ul.task-list li input[type="checkbox"] {
 
 
 <link rel="stylesheet" href="styles.css">
-<meta property="og:title" content="Projects – Perception &amp; Engineering">
+<meta property="og:title" content="Projects — Noé Fontana">
 <meta property="og:description" content="Technical notes on Perception, ML, and Engineering Leadership.">
 <meta property="og:site_name" content="Perception &amp; Engineering">
-<meta name="twitter:title" content="Projects – Perception &amp; Engineering">
+<meta name="twitter:title" content="Projects — Noé Fontana">
 <meta name="twitter:description" content="Technical notes on Perception, ML, and Engineering Leadership.">
 <meta name="twitter:card" content="summary">
 </head>
@@ -148,52 +148,43 @@ ul.task-list li input[type="checkbox"] {
 <!-- margin-sidebar -->
     
 <!-- main -->
-<main class="content" id="quarto-document-content" tabindex="-1">
-
-<header id="title-block-header" class="quarto-title-block default">
-<div class="quarto-title">
-<h1 class="title">Projects</h1>
-</div>
+<main class="content" id="quarto-document-content" tabindex="-1"><header id="title-block-header" class="quarto-title-block"></header>
 
 
 
-<div class="quarto-title-meta">
 
-    
-  
-    
-  </div>
-  
-
-
-</header>
-
-
+<section id="projects" class="level1 home-name home-hero projects-hero">
+<h1 class="home-name">Projects</h1>
 <p>My public repositories are where I test ideas around perception software and agent-assisted engineering workflows. Most of my personal experiments are still private, so this is a small selection, roughly in the order I built them.</p>
-<hr>
-<section id="vernier" class="level3">
-<h3 class="anchored" data-anchor-id="vernier"><a href="https://github.com/NoeFontana/vernier">vernier</a></h3>
+</section>
+<section id="vernier" class="level3 no-anchor project-entry">
+<h3 class="no-anchor" data-anchor-id="vernier"><a href="https://github.com/NoeFontana/vernier">vernier</a></h3>
+<div class="project-links">
 <p><a href="https://github.com/NoeFontana/vernier">GitHub</a> · <a href="https://pypi.org/project/vernier/">PyPI</a> · <a href="https://crates.io/crates/vernier">Crates.io</a></p>
+</div>
 <p>Evaluation toolbox for 2D vision models (detection, segmentation, keypoints, LVIS). Much faster than alternatives. Bit-identical to references. With additional features for production evaluation pipelines (e.g.&nbsp;scenario slicing, error decomposition…).</p>
 <p>As an agentic-coding sandbox, <code>vernier</code> was an easy starting point: the scope was tight, reference oracles were exact, and the target metric was straightforward: cut latency without breaking bit-wise parity.</p>
-<hr>
 </section>
-<section id="locus-tag-render-tag" class="level3">
-<h3 class="anchored" data-anchor-id="locus-tag-render-tag"><a href="https://github.com/NoeFontana/locus-tag">locus-tag</a> &amp; <a href="https://github.com/NoeFontana/render-tag">render-tag</a></h3>
-<p><a href="https://github.com/NoeFontana/locus-tag">locus-tag</a> · <a href="https://noefontana.github.io/locus-tag/latest/">Docs</a> · <a href="https://pypi.org/project/locus-tag/">PyPI</a> · <a href="https://github.com/NoeFontana/render-tag">render-tag</a> · <a href="./posts/2026-03-07-vibe-coding-pipelines/index.html">Write-up</a></p>
-<p><code>locus-tag</code> is an experimental AprilTag/ArUco detector and 6-DOF pose estimator in Rust with zero-copy, GIL-releasing Python bindings and built-in Rerun telemetry. It has been an experiment on prioritizing integration testing over unit testing, leveraging <code>render-tag</code>, a Blender synthetic data generator, so changes could be checked end-to-end against exact ground truths. Building it in a simulation-driven closed loop surfaced the usual sim-to-real friction: early synthetic renders didn’t match real camera noise and failure modes.</p>
+<section id="locus-tag-and-render-tag" class="level3 no-anchor project-entry">
+<h3 class="no-anchor" data-anchor-id="locus-tag-and-render-tag"><a href="https://github.com/NoeFontana/locus-tag">locus-tag</a> <span class="project-conjunction">and</span> <a href="https://github.com/NoeFontana/render-tag">render-tag</a></h3>
+<div class="project-links">
+<p><a href="https://noefontana.github.io/locus-tag/latest/">Docs</a> · <a href="./posts/2026-03-07-vibe-coding-pipelines/index.html">Write-up</a> · <a href="https://pypi.org/project/locus-tag/">PyPI</a></p>
+</div>
+<p><code>locus-tag</code> is an AprilTag/ArUco detector and 6-DOF pose estimator in Rust with zero-copy, GIL-releasing Python bindings and built-in Rerun telemetry.</p>
+<p>It has been an experiment on prioritizing integration testing over unit testing, leveraging <code>render-tag</code>, a Blender synthetic data generator, so changes could be checked end-to-end against exact ground truths. Building it in a simulation-driven closed loop surfaced the usual sim-to-real friction: early synthetic renders didn’t match real camera noise and failure modes.</p>
 <p>On current benchmarks, <code>locus-tag</code>’s performance is SOTA on both real and simulated data.</p>
-<hr>
 </section>
-<section id="helicoid-early" class="level3">
-<h3 class="anchored" data-anchor-id="helicoid-early"><a href="https://github.com/NoeFontana/helicoid">helicoid</a> <em>(early)</em></h3>
+<section id="helicoid-early" class="level3 no-anchor project-entry">
+<h3 class="no-anchor" data-anchor-id="helicoid-early"><a href="https://github.com/NoeFontana/helicoid">helicoid</a> <span class="project-status">early</span></h3>
+<div class="project-links">
 <p><a href="https://github.com/NoeFontana/helicoid">GitHub</a></p>
+</div>
 <p>Reinventing the wheel without the standard library. <code>no_std</code> and zero-allocation Lie groups with structured Jacobians, charts, geodesics and B-splines.</p>
 <p>Unlike <code>vernier</code>, there is no single exact external oracle here. Specifications live in committed truth tables verified against an <code>mpmath</code> reference corpus and benchmarked against an envelope of existing libraries (<code>Sophus</code>, <code>manif</code>, <code>GTSAM</code>, <code>sophus-rs</code>, <code>nalgebra</code>), giving the coding agent room to push speed and numerical precision past the reference implementations as long as it stays inside the spec.</p>
 <p>Since the evaluated Lie algebra libraries each choose different trade-offs, there is no clean “better” library for every application. Helicoid has been internally evaluated to be suitable for optimization on manifolds appearing in perception problems.</p>
-
-
 </section>
+
+
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
